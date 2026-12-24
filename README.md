@@ -4,7 +4,7 @@
 
 Scrivi il nome di un paese o di una città vera e vai a camminarci dentro, in scala 1:1 e in pixel-art.
 
-## ▶️ [Gioca subito nel browser](https://d-games-dev.github.io/pixeltown/)
+## ▶️ [Gioca subito nel browser](https://TUONOME.github.io/pixeltown/)
 
 ## ⬇️ [Scarica il gioco](../../releases/latest/download/Pixeltown.html)
 
