@@ -4,13 +4,17 @@
 
 Scrivi il nome di un paese o di una città vera e vai a camminarci dentro, in scala 1:1 e in pixel-art.
 
-## ▶️ [Gioca subito nel browser](https://d-games-dev.github.io/pixeltown/)
+## ▶️ [Gioca subito nel browser](https://TUONOME.github.io/pixeltown/)
 
 ## ⬇️ [Scarica il gioco](../../releases/latest/download/Pixeltown.html)
 
 Il gioco è un unico file HTML: scaricalo e aprilo con un doppio clic. Non si installa nulla.
 
 **Serve:** un PC con mouse e tastiera, Chrome, Edge o Firefox aggiornati e una connessione a internet, perché le mappe si scaricano al momento.
+
+## Da dove si parte
+
+Scrivi il nome di un posto oppure clicca sulla mappa iniziale per mettere il segnaposto: si parte da lì, e il riquadro rosso mostra la zona che verrà caricata.
 
 ## Comandi
 
@@ -40,6 +44,7 @@ Il primo caricamento di un posto può richiedere qualche minuto.
 ## Fonti e crediti
 
 - Mappe: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), tramite Nominatim, Photon e Overpass
+- Mappa iniziale: OpenFreeMap © [OpenMapTiles](https://www.openmaptiles.org/), Data from OpenStreetMap
 - Foto aerea AGEA 2020, altezze DBTR e quote DTM 5x5: Regione Emilia-Romagna
 - Altezza degli alberi: Meta e World Resources Institute, distribuita da Taylor Geospatial su Source Cooperative (CC BY)
 - Quote nel resto del mondo: Terrain Tiles, Mapzen / AWS
